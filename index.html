@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Trong Hieu PC</title>
+
+<style>
+
+body{
+background:linear-gradient(135deg,#0a0a14,#1a0033);
+font-family:Arial;
+color:white;
+margin:0;
+text-align:center;
+}
+
+h1{
+color:#b366ff;
+margin-top:30px;
+font-size:42px;
+}
+
+.container{
+display:flex;
+justify-content:center;
+gap:40px;
+flex-wrap:wrap;
+margin-top:40px;
+}
+
+.card{
+background:#141428;
+padding:25px;
+width:260px;
+border-radius:18px;
+box-shadow:0 0 25px #6a00ff50;
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+box-shadow:0 0 35px #a64dff;
+}
+
+.card h2{
+color:#c084ff;
+}
+
+button{
+margin-top:15px;
+padding:12px 25px;
+border:none;
+border-radius:10px;
+background:linear-gradient(45deg,#7a00ff,#b366ff);
+color:white;
+font-size:15px;
+cursor:pointer;
+}
+
+button:hover{
+transform:scale(1.05);
+}
+
+.contact{
+margin-top:60px;
+}
+
+.music{
+position:fixed;
+bottom:20px;
+right:20px;
+background:#7a00ff;
+border:none;
+border-radius:50%;
+width:60px;
+height:60px;
+font-size:20px;
+color:white;
+cursor:pointer;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<h1>Trong Hieu PC</h1>
+
+<h2>Free Download</h2>
+
+<div class="container">
+
+<div class="card">
+<h2>BlueStacks</h2>
+<p>Phiên bản giả lập này dành cho máy yếu</p>
+
+<a href="BlueStacksInstaller.exe" download>
+<button>Tải BlueStacks</button>
+</a>
+
+</div>
+
+<div class="card">
+<h2>ULTIMATE Tool</h2>
+
+<p>Tool tối ưu máy</p>
+<p>Mật khẩu giải nén: <b>1</b></p>
+<p>Mật khẩu trong tool: <b>10</b></p>
+
+<a href="ULTIMATE.rar" download>
+<button>Tải Tool</button>
+</a>
+
+</div>
+
+<div class="card">
+
+<h2>TLauncher</h2>
+<p>Dùng để chơi Minecraft</p>
+
+<a href="TLauncher.exe" download>
+<button>Tải TLauncher</button>
+</a>
+
+</div>
+
+</div>
+
+<div class="contact">
+
+<h2>Liên Hệ</h2>
+
+<a href="https://www.facebook.com/share/1VPD7pX8Am/" target="_blank">
+<button>Facebook</button>
+</a>
+
+<br><br>
+
+<a href="https://zalo.me/84924999469" target="_blank">
+<button>Zalo: 0924999469</button>
+</a>
+
+</div>
+
+<button class="music" onclick="toggleMusic()">🔊</button>
+
+<audio id="music" autoplay loop>
+<source src="Nhac.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+
+let music=document.getElementById("music")
+
+function toggleMusic(){
+if(music.paused){
+music.play()
+}else{
+music.pause()
+}
+}
+
+</script>
+
+</body>
+</html>
